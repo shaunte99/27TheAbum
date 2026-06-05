@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>27 — Chapter 27</title>
+
+<link rel="stylesheet" href="css/styles.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="background-glow"></div>
+
+<section class="hero">
+
+    <div class="cover-container">
+
+        <img
+        id="cover"
+        src="images/c38e9820-cd35-409e-adf1-b2d673b60afe.png"
+        alt="27 Cover">
+
+    </div>
+
+    <div class="album-info">
+
+        <span class="chapter">
+            CHAPTER 27
+        </span>
+
+        <h1>27</h1>
+
+        <p class="subtitle">
+            A Birthday Release
+        </p>
+
+        <p class="description">
+            Side A reflects love.<br>
+            Side B reflects faith.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="player-section">
+
+    <div class="now-playing">
+
+        <span class="side" id="side">
+            SIDE A
+        </span>
+
+        <h2 id="trackTitle">
+            Love You From A Distance
+        </h2>
+
+    </div>
+
+    <audio id="audio"></audio>
+
+    <div class="controls">
+
+        <button id="prev">
+            ⏮
+        </button>
+
+        <button id="play">
+            ▶
+        </button>
+
+        <button id="next">
+            ⏭
+        </button>
+
+    </div>
+
+    <div class="progress-wrapper">
+
+        <span id="currentTime">0:00</span>
+
+        <input
+        type="range"
+        id="progress"
+        value="0">
+
+        <span id="duration">0:00</span>
+
+    </div>
+
+</section>
+
+<section class="tracklist">
+
+    <div class="track active"
+    data-index="0">
+
+        <span>SIDE A</span>
+
+        <h3>Love You From A Distance</h3>
+
+    </div>
+
+    <div class="track"
+    data-index="1">
+
+        <span>SIDE B</span>
+
+        <h3>Good Enough</h3>
+
+    </div>
+
+</section>
+
+<section class="about">
+
+    <h3>ABOUT THIS CHAPTER</h3>
+
+    <p>
+        27 is a birthday release.
+    </p>
+
+    <p>
+        Two songs.
+        Two sides.
+        One story.
+    </p>
+
+</section>
+
+<script src="js/player.js"></script>
+
+</body>
+</html>
